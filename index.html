@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Speed Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🖋 Typing Speed Analyzer</h1>
+    <div id="sentence"></div>
+    <textarea id="input" placeholder="Type the above sentence..."></textarea>
+    
+    <div class="stats">
+      <p>Time: <span id="time">0</span> s</p>
+      <p>WPM: <span id="wpm">0</span></p>
+      <p>Errors: <span id="errors">0</span></p>
+    </div>
+    
+    <div class="progress-container">
+      <div class="progress-bar" id="progress"></div>
+    </div>
+    
+    <button id="restart">Restart</button>
+  </div>
+
+  <script src="typing.js"></script>
+</body>
+</html>
